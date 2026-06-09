@@ -35,7 +35,7 @@ jobs:
       - uses: actions/setup-node@6044e13b5dc448c55e2357c09f80417699197238
         with:
           node-version: ${{ steps.nvm.outputs.NODE_VERSION }}
-      - uses: MetaMask/action-create-release-pr@268f95dd4099efbf661dd8ad7a979e7c8cc61ff9
+      - uses: MetaMask/action-create-release-pr@15b416cc72f8fde9f784896a79d42defba2e2251
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
